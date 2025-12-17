@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I’m Mats 👋
 
-<!--
-**matszook/matszook** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT student with interest in cybersecurity, networking, and systems  
+🛠️ Learning through hands-on labs and projects
 
-Here are some ideas to get you started:
+## Skills
+- Linux (Kali, Ubuntu)
+- Networking basics (TCP/IP, DNS)
+- Cybersecurity fundamentals
+- Docker
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 🔐 Vulnerability Testing Lab → [Repo link]
+- 🐳 Docker Homelab → [Repo link]
+- 🌐 Network Scanning with Nmap → [Repo link]
+
+## Portfolio Website
+🌍 https://matszook.github.io
+
+## Currently learning
+- Vulnerability analysis
+- Linux administration
+- Network security
